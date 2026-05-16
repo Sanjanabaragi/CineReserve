@@ -1,0 +1,16 @@
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\bin\Debug\net8.0\CineReserveAPI.Helpers.deps.json
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\bin\Debug\net8.0\CineReserveAPI.Helpers.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\bin\Debug\net8.0\CineReserveAPI.Helpers.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\bin\Debug\net8.0\CineReserveAPI.Models.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\bin\Debug\net8.0\CineReserveAPI.Models.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.csproj.AssemblyReference.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.AssemblyInfoInputs.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.AssemblyInfo.cs
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.csproj.CoreCompileInputs.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.sourcelink.json
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineRese.D18AE7B7.Up2Date
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\refint\CineReserveAPI.Helpers.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\CineReserveAPI.Helpers.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Helpers\obj\Debug\net8.0\ref\CineReserveAPI.Helpers.dll

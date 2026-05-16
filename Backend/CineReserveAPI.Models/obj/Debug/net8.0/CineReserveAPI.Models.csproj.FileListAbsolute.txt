@@ -1,0 +1,12 @@
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\bin\Debug\net8.0\CineReserveAPI.Models.deps.json
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\bin\Debug\net8.0\CineReserveAPI.Models.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\bin\Debug\net8.0\CineReserveAPI.Models.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\CineReserveAPI.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\CineReserveAPI.Models.AssemblyInfoInputs.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\CineReserveAPI.Models.AssemblyInfo.cs
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\CineReserveAPI.Models.csproj.CoreCompileInputs.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\CineReserveAPI.Models.sourcelink.json
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\CineReserveAPI.Models.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\refint\CineReserveAPI.Models.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\CineReserveAPI.Models.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.Models\obj\Debug\net8.0\ref\CineReserveAPI.Models.dll

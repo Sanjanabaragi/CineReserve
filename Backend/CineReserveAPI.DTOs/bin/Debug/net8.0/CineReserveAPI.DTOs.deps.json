@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CineReserveAPI.DTOs/1.0.0": {
+        "dependencies": {
+          "CineReserveAPI.Models": "1.0.0"
+        },
+        "runtime": {
+          "CineReserveAPI.DTOs.dll": {}
+        }
+      },
+      "CineReserveAPI.Models/1.0.0": {
+        "runtime": {
+          "CineReserveAPI.Models.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CineReserveAPI.DTOs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CineReserveAPI.Models/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

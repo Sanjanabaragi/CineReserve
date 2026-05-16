@@ -1,0 +1,16 @@
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\bin\Debug\net8.0\CineReserveAPI.DTOs.deps.json
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\bin\Debug\net8.0\CineReserveAPI.DTOs.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\bin\Debug\net8.0\CineReserveAPI.DTOs.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\bin\Debug\net8.0\CineReserveAPI.Models.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\bin\Debug\net8.0\CineReserveAPI.Models.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.csproj.AssemblyReference.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.AssemblyInfoInputs.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.AssemblyInfo.cs
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.csproj.CoreCompileInputs.cache
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.sourcelink.json
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineRese.D936E598.Up2Date
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\refint\CineReserveAPI.DTOs.dll
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\CineReserveAPI.DTOs.pdb
+C:\Users\Sanjana Baragi\source\repos\CineReserveAPI\CineReserveAPI.DTOs\obj\Debug\net8.0\ref\CineReserveAPI.DTOs.dll

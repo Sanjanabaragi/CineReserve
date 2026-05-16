@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="CineReserveAPI.DAL/CineReserveAPI.DAL.csproj" />
+  <Project Path="CineReserveAPI.DTOs/CineReserveAPI.DTOs.csproj" />
+  <Project Path="CineReserveAPI.Helpers/CineReserveAPI.Helpers.csproj" />
+  <Project Path="CineReserveAPI.Middleware/CineReserveAPI.Middleware.csproj" />
+  <Project Path="CineReserveAPI.Models/CineReserveAPI.Models.csproj" />
+  <Project Path="CineReserveAPI.Services/CineReserveAPI.Services.csproj" />
+  <Project Path="CineReserveAPI/CineReserveAPI.csproj" />
+</Solution>

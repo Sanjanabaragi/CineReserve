@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C6034C-273D-227B-F5C3-47EF30034656}|CineReserveAPI.DAL\\CineReserveAPI.DAL.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C6034C-273D-227B-F5C3-47EF30034656}|CineReserveAPI.DAL\\CineReserveAPI.DAL.csproj|solutionrelative:cinereserveapi.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7AAD6E3-0DE2-EDE4-124E-EBA287D05D9E}|CineReserveAPI.DTOs\\CineReserveAPI.DTOs.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi.dtos\\movieanalyticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7AAD6E3-0DE2-EDE4-124E-EBA287D05D9E}|CineReserveAPI.DTOs\\CineReserveAPI.DTOs.csproj|solutionrelative:cinereserveapi.dtos\\movieanalyticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30AEDEB-8718-8042-868D-72018ACE5F1A}|CineReserveAPI\\CineReserveAPI.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C30AEDEB-8718-8042-868D-72018ACE5F1A}|CineReserveAPI\\CineReserveAPI.csproj|solutionrelative:cinereserveapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8D4D59F-5035-7DDB-528D-ACACB8AA4F95}|CineReserveAPI.Services\\CineReserveAPI.Services.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi.services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8D4D59F-5035-7DDB-528D-ACACB8AA4F95}|CineReserveAPI.Services\\CineReserveAPI.Services.csproj|solutionrelative:cinereserveapi.services\\authservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7AAD6E3-0DE2-EDE4-124E-EBA287D05D9E}|CineReserveAPI.DTOs\\CineReserveAPI.DTOs.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi.dtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7AAD6E3-0DE2-EDE4-124E-EBA287D05D9E}|CineReserveAPI.DTOs\\CineReserveAPI.DTOs.csproj|solutionrelative:cinereserveapi.dtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2C6034C-273D-227B-F5C3-47EF30034656}|CineReserveAPI.DAL\\CineReserveAPI.DAL.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi.dal\\migrations\\20260516052743_analyticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2C6034C-273D-227B-F5C3-47EF30034656}|CineReserveAPI.DAL\\CineReserveAPI.DAL.csproj|solutionrelative:cinereserveapi.dal\\migrations\\20260516052743_analyticsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30AEDEB-8718-8042-868D-72018ACE5F1A}|CineReserveAPI\\CineReserveAPI.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30AEDEB-8718-8042-868D-72018ACE5F1A}|CineReserveAPI\\CineReserveAPI.csproj|solutionrelative:cinereserveapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8D4D59F-5035-7DDB-528D-ACACB8AA4F95}|CineReserveAPI.Services\\CineReserveAPI.Services.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi.services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8D4D59F-5035-7DDB-528D-ACACB8AA4F95}|CineReserveAPI.Services\\CineReserveAPI.Services.csproj|solutionrelative:cinereserveapi.services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30AEDEB-8718-8042-868D-72018ACE5F1A}|CineReserveAPI\\CineReserveAPI.csproj|c:\\users\\sanjana baragi\\source\\repos\\cinereserveapi\\cinereserveapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30AEDEB-8718-8042-868D-72018ACE5F1A}|CineReserveAPI\\CineReserveAPI.csproj|solutionrelative:cinereserveapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovieAnalyticsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DTOs\\MovieAnalyticsDto.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI.DTOs\\MovieAnalyticsDto.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DTOs\\MovieAnalyticsDto.cs",
+              "RelativeToolTip": "CineReserveAPI.DTOs\\MovieAnalyticsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:31:30.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthServices.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.Services\\AuthServices.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI.Services\\AuthServices.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.Services\\AuthServices.cs",
+              "RelativeToolTip": "CineReserveAPI.Services\\AuthServices.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T06:13:28.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DTOs\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI.DTOs\\UserResponseDto.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DTOs\\UserResponseDto.cs",
+              "RelativeToolTip": "CineReserveAPI.DTOs\\UserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T06:11:58.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260516052743_AnalyticsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DAL\\Migrations\\20260516052743_AnalyticsDto.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI.DAL\\Migrations\\20260516052743_AnalyticsDto.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DAL\\Migrations\\20260516052743_AnalyticsDto.cs",
+              "RelativeToolTip": "CineReserveAPI.DAL\\Migrations\\20260516052743_AnalyticsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:27:43.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI.DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.DAL\\AppDbContext.cs",
+              "RelativeToolTip": "CineReserveAPI.DAL\\AppDbContext.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAYwEMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:23:56.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CineReserveAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI\\appsettings.json",
+              "RelativeToolTip": "CineReserveAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T06:27:14.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI.Services\\MovieService.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI.Services\\MovieService.cs",
+              "RelativeToolTip": "CineReserveAPI.Services\\MovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:50:10.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI\\Program.cs",
+              "RelativeToolTip": "CineReserveAPI\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:14:21.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CineReserveAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Sanjana Baragi\\source\\repos\\CineReserveAPI\\CineReserveAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CineReserveAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:10:18.439Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
